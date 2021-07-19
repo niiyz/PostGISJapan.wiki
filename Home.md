@@ -1,8 +1,5 @@
 Welcome to the PostGISJapan wiki!
 
-https://postgis.net/docs/manual-3.1/ST_AsGeoJSON.html
-
-
 - ST_Unionはシングルポリゴンを返す
 - ST_Unionは内側の線消す
 - ST_Collectはマルチ系(マルチポリゴン、マルチラインストリング)を返す
